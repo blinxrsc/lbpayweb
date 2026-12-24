@@ -77,5 +77,6 @@ database/*.sqlite
 **/*.patch
 **/*.rej
 **/*.orig
+*.patch
 # import data — run `import:outlets` against the mounted file instead
 Stores.csv
